@@ -22,3 +22,11 @@ Repositório dedicado aos estudos, exercícios práticos e projetos desenvolvido
 * **Programação no Banco:** Criação e manutenção de *Stored Procedures* parametrizadas para encapsular regras de negócio e operações de CRUD.
 
 ---
+
+## 👩‍💻 Autora
+
+Desenvolvido por **Lidia Messias** — Desenvolvedora Full Stack.
+
+[![GitHub](https://img.shields.io/badge/GitHub-LidiaMessias-181717?style=for-the-badge&logo=github)](https://github.com/LidiaMessias)
+[![Portfólio](https://img.shields.io/badge/Portfólio-lidiamess.dev.br-0284C7?style=for-the-badge&logo=google-chrome&logoColor=white)](https://www.lidiamess.dev.br)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/lidiamessias/)
