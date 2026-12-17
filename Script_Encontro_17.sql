@@ -102,7 +102,7 @@ JOIN NEQ_SERVICE_LIMITS sl
 ON d.delivery_days > sl.max_days
 WHERE sl.service_type = 'Padrão';
 
--- Liste vendedores que atingiram metas de faturamento que dão direito a bônus acima de 10%. - NEQ_SALESPERSONS, NEQ_BONUS_TIERS.
+-- 15. Liste vendedores que atingiram metas de faturamento que dão direito a bônus acima de 10%. - NEQ_SALESPERSONS, NEQ_BONUS_TIERS.
 
 
 

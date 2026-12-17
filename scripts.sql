@@ -15,6 +15,9 @@ CREATE TABLE NOVEL (
     AUDIENCE FLOAT
 ); 
 
+ALTER TABLE NOVEL
+MODIFY COLUMN AUDIENCE VARCHAR(20) NULL;
+
 CREATE TABLE ACTOR (
 	ACTOR_ID INT AUTO_INCREMENT PRIMARY KEY,
     NAME VARCHAR(255) NOT NULL,
@@ -59,6 +62,10 @@ INSERT INTO NOVEL VALUES 	(NULL, 'Pantanal', 1990, 'Drama / Romance rural', 21.6
                             (NULL, 'Avenida Brasil', 2012, 'Drama / Suspense', 38.8),
                             (NULL, 'Os Dez Mandamentos', 2015, 'Drama épico / Bíblico', 16.2);
 
+UPDATE NOVEL SET AUDIENCE = '14 anos' WHERE ID IN (1, 2, 6, 12);
+UPDATE NOVEL SET AUDIENCE = '12 anos' WHERE ID IN (3, 4, 5, 8, 9, 10, 11);
+UPDATE NOVEL SET AUDIENCE = 'Livre'   WHERE ID = 7;
+
 INSERT INTO ACTOR VALUES	(NULL, 'Cristiana Oliveira', 62, 'Juma Marruá', 150000.00),
 							(NULL, 'Fernanda Souza', 42, 'Mili', 90000.00),
                             (NULL, 'Bianca Rinaldi', 52, 'Isaura', 110000.00),
@@ -85,3 +92,5 @@ SELECT NAME FROM BROADCASTER;
 SELECT * FROM NOVEL ORDER BY YEAR ASC;
 SELECT * FROM ACTOR ORDER BY AGE;
 SELECT * FROM BROADCASTER ORDER BY FOUNDATION_YEAR;
+
+UPDATE NOVEL SET GENRE = 'Épico' WHERE ID = 10;
