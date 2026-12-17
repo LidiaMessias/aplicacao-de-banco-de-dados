@@ -147,3 +147,9 @@ CREATE TRIGGER SET_PET_AVAILABLE
 	END $$
 
 DELIMITER ;
+
+/* 5. Como melhorar o faturamento do app?
+Adicionar a possibilidade de incluir uma nova tabela PET_OWNERS, que seriam donos de pet que gostariam de compartilhar seu 
+animalzinho para ser acolhido por outra pessoa. Da forma como está a Michele precisaria adquirir mais pets se quiser ampliar 
+seu negócio. Adicionando a inclusão de novos pets com novos donos ela consegue disponibilizar mais opções sem aumentar
+o seu custo.
